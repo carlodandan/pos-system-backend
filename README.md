@@ -6,7 +6,7 @@ This is the backend API for the POS (Point Of Sale) system. It provides user aut
 
 - Node.js (v16 or higher recommended)
 - npm (comes with Node.js)
-- A Google Cloud project with OAuth 2.0 credentials (Google Client ID)
+- A Google Cloud project with OAuth 2.0 credentials (Google Client ID), visit [WIKI](https://github.com/carlodandan/pos-system-backend/wiki) to know how.
 
 ## Environment Setup
 
